@@ -100,9 +100,10 @@ Kernel · system calls · file descriptors · processes · inter-process communi
 - Only one ZoneFS process can run at a time (it holds local port `47391`). Launching it again just brings the existing window back.
 - Full details, diagrams and the list of challenges we solved are in `ZoneFS_Project_Report.docx`.
 
+
 ## Authors
 
-- [Your name], [Student ID]
-- [Group member names, if any]
+- Muhammad Raihanul Alam
+- ID:2413950642
 
-Course: [Course title and code] · [University]
+Course: CSE323-Operating System
